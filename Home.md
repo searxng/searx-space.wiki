@@ -12,3 +12,5 @@ https://report-uri.io/
 --------
 
 https://cipherli.st/
+
+https://www.howsmyssl.com/s/api.html
